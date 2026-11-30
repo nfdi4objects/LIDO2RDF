@@ -45,6 +45,20 @@
             <type>crm:E22_Human-Made_Object</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Lido</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -54,6 +68,20 @@
           <target_relation>
             <relationship>crm:P102_has_title</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Title</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:objectIdentificationWrap/lido:titleWrap/lido:titleSet/lido:appellationValue</source_node>
@@ -72,6 +100,20 @@
           <target_relation>
             <relationship>crm:P2_has_type</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Type</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:objectWorkTypeWrap/lido:objectWorkType/lido:conceptID</source_node>
@@ -90,6 +132,20 @@
           <target_relation>
             <relationship>crm:P2_has_type</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Type 1.1</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:classificationWrap/lido:classification/lido:conceptID</source_node>
@@ -108,6 +164,20 @@
           <target_relation>
             <relationship>crm:P1_is_identified_by</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Work ID</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:repositoryWrap/lido:repositorySet/lido:workID</source_node>
@@ -126,6 +196,20 @@
           <target_relation>
             <relationship>crm:P3_has_note</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Doc</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:objectDescriptionWrap/lido:objectDescriptionSet/lido:descriptiveNoteValue</source_node>
@@ -144,6 +228,20 @@
           <target_relation>
             <relationship>crm:P45_consists_of</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Material</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:eventMaterialsTech/lido:materialsTech/lido:termMaterialsTech/lido:conceptID</source_node>
@@ -162,6 +260,20 @@
           <target_relation>
             <relationship>crm:P33_used_specific_technique</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Tech</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:eventMaterialsTech/lido:materialsTech/lido:termMaterialsTech/lido:conceptID</source_node>
@@ -180,6 +292,20 @@
           <target_relation>
             <relationship>crm:P43_has_dimension</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Dim</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:objectMeasurementsWrap/lido:objectMeasurementsSet/lido:objectMeasurements/lido:measurementsSet</source_node>
@@ -198,6 +324,20 @@
           <target_relation>
             <relationship>crm:P12i_was_present_at</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Event type</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:eventWrap/lido:eventSet/lido:event/lido:eventType/lido:conceptID</source_node>
@@ -216,6 +356,20 @@
           <target_relation>
             <relationship>crm:P12_occurred_in_the_presence_of</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Event</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:event</source_node>
@@ -234,12 +388,90 @@
           <target_relation>
             <relationship>crm:P1_is_identified_by</relationship>
           </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Lido-ID</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
         </path>
         <range>
           <source_node>lido:lidoRecID</source_node>
           <target_node>
             <entity>
               <type>crm:E42_Identifier</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:subjectSet</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P67_refers_to</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Info</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>crm:E73_Information_Object</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:administrativeMetadata/lido:resourceWrap/lido:resourceSet</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P67_refers_to</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Media</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>crm:E73_Information_Object</type>
             </entity>
           </target_node>
         </range>
@@ -253,6 +485,20 @@
             <type>crm:E5_Event</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Event type</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -335,6 +581,20 @@
             <type>crm:E54_Dimension</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Measurement</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -399,6 +659,20 @@
             <type>crm:E39_Actor</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Actor</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -445,6 +719,20 @@
             <type>crm:E39_Actor</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Actor in role</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -491,6 +779,20 @@
             <type>crm:E52_Time-Span</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Date</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -537,6 +839,20 @@
             <type>crm:E53_Place</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Place</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -583,6 +899,20 @@
             <type>crm:E55_Type</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Concept</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -611,6 +941,20 @@
             <type>crm:E58_Measurement_Unit</type>
           </entity>
         </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Measurement Unit</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
       </domain>
       <link skip="false">
         <path>
@@ -622,10 +966,250 @@
           </target_relation>
         </path>
         <range>
-          <source_node />
+          <source_node>skos:prefLabel</source_node>
           <target_node>
             <entity>
               <type>rdfs:Literal</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+    </mapping>
+    <mapping>
+      <domain>
+        <source_node>lido:subjectSet</source_node>
+        <target_node>
+          <entity>
+            <type>crm:E73_Information_Object</type>
+          </entity>
+        </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Information</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
+      </domain>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:subject/lido:subjectConcept/skos:Concept/skos:prefLabel</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P62_depicts</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Depicts</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node>lido:subject/lido:subjectConcept/skos:Concept/skos:prefLabel</source_node>
+          <target_node>
+            <entity>
+              <type>crm:E35_Title</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:subject/lido:subjectConcept/skos:Concept/skos:notation</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P3_has_note</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Has note</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>Literal</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:subject/lido:subjectConcept/skos:Concept[@rdf:about]</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P3_has_note</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=About</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>crm:E55_Type</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+    </mapping>
+    <mapping>
+      <domain>
+        <source_node>lido:resourceSet</source_node>
+        <target_node>
+          <entity>
+            <type>crm:E73_Information_Object</type>
+          </entity>
+        </target_node>
+        <comments>
+          <comment type="">
+            <rationale>title=Media</rationale>
+            <alternatives />
+            <typical_mistakes />
+            <local_habits />
+            <link_to_cook_book />
+            <example>
+              <example_source />
+              <example_target />
+            </example>
+            <comments_last_update date="" person="" />
+          </comment>
+        </comments>
+      </domain>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:resourceRepresentation/lido:linkResource</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P3_has_note</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Ressource-Link</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>Literal</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:resourceRepresentation[@lido:type]</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P2_has_type</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Type</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>crm:E55_Type</type>
+            </entity>
+          </target_node>
+        </range>
+      </link>
+      <link>
+        <path>
+          <source_relation>
+            <relation>lido:resourceType/skos:Concept[@rdf:about]</relation>
+          </source_relation>
+          <target_relation>
+            <relationship>crm:P2_has_type</relationship>
+          </target_relation>
+          <comments>
+            <comment type="">
+              <rationale>title=Type</rationale>
+              <alternatives />
+              <typical_mistakes />
+              <local_habits />
+              <link_to_cook_book />
+              <example>
+                <example_source />
+                <example_target />
+              </example>
+              <comments_last_update date="" person="" />
+            </comment>
+          </comments>
+        </path>
+        <range>
+          <source_node />
+          <target_node>
+            <entity>
+              <type>crm:E55_Type</type>
             </entity>
           </target_node>
         </range>
